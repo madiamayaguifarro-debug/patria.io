@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:#0a141e;
+}
+
+.logo{
+    color:#9fe3c5;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 12px;
+}
+
+.hero-static{
+    height:90vh;
+    background-image:
+    linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url('../img/imagen1.png');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding-left:8%;
+    color:white;
+}
+
+.logo-hero{
+    width:120px;
+    margin-bottom:20px;
+}
+
+.hero-static h1{
+    font-size:55px;
+}
+
+.hero-static span{
+    color:#9fe3c5;
+}
+
+.btn-matricula{
+    margin-top:25px;
+    padding:15px 40px;
+    background:#6ec1a5;
+    color:white;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.carousel-box{
+    position:relative;
+    height:400px;
+    overflow:hidden;
+}
+
+.slide-carrera{
+    position:absolute;
+    width:100%;
+    height:100%;
+    opacity:0;
+
+    transition:1s;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.slide-carrera.active{
+    opacity:1;
+}
